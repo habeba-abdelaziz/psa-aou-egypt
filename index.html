@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PSA AOU Egypt</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: friendly, quick, student-to-student
+   IDEA: a pocket contact card handed out on campus, same family as the PSA flyer
+   PICTURE: the navy header band with a big PSA mark, then two ambassador cards
+   COLOUR and TYPE: flyer navy #0d004d, lavender ground, cyan accent #56e2e1; DM Sans
+   LAYOUT: one narrow phone column, big tap targets */
+:root{color-scheme:light dark;--bg:light-dark(#edecf6,#0a0538);--card:light-dark(#fff,#160d55);--ink:light-dark(#0d004d,#f2f1fb);--soft:light-dark(#4b4580,#b9b5e0);--navy:#0d004d;--cyan:#56e2e1;--line:light-dark(#d6d3ef,#2b2270)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{background:var(--navy);color:#fff;text-align:center;padding:40px 20px 64px}
+.mark{width:84px;height:84px;margin:0 auto 18px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#5a3f9e,#b8b3e3 55%,#56e2e1);font-weight:700;font-size:26px;letter-spacing:.5px;color:#0d004d;box-shadow:0 0 0 6px rgba(86,226,225,.18)}
+.top h1{margin:0;font-size:clamp(26px,6vw,34px);line-height:1.1;text-wrap:balance}
+.top .country{margin:8px 0 0;color:var(--cyan);font-size:20px;font-weight:500}
+.top .sub{margin:10px auto 0;max-width:34ch;color:#cfcbef;font-size:15px}
+</style>
+<header class="top">
+  <div class="mark" aria-hidden="true">PSA</div>
+  <h1>PSA - Arab Open University</h1>
+  <p class="country">Egypt</p>
+  <p class="sub">Pearson Student Ambassadors · 2026-2027. Help with MyLab, eTextbook and study tips from students who have been there.</p>
+</header>
+
+<style>
+main{max-width:520px;margin:-36px auto 0;padding:0 16px 40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:0 10px 30px -18px rgba(13,0,77,.45)}
+.card+.card{margin-top:16px}
+.card h2{margin:0;font-size:22px;line-height:1.2}
+.card .role{margin:2px 0 14px;color:var(--soft);font-size:14px}
+.btn{display:flex;align-items:center;gap:12px;min-height:56px;padding:10px 16px;border-radius:999px;text-decoration:none;font-weight:500;border:1.5px solid var(--navy);transition:transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
+.btn+.btn{margin-top:10px}
+.btn svg{flex:none;width:24px;height:24px}
+.btn span{display:flex;flex-direction:column;line-height:1.25}
+.btn small{font-size:13px;font-weight:400;opacity:.8;overflow-wrap:anywhere}
+.wa{background:var(--navy);color:#fff}
+.mail{background:transparent;color:var(--ink);border-color:var(--ink)}
+.info{margin-top:20px;display:grid;gap:8px;color:var(--soft);font-size:15px;text-align:center}
+.info b{color:var(--ink);font-weight:500}
+.online{background:var(--card);border:1.5px solid var(--cyan);border-radius:16px;padding:14px 16px;margin-bottom:6px}
+.online b{font-weight:700}
+.love{text-align:center;margin:28px 0 0;font-weight:700;font-size:20px}
+</style>
+<main>
+  <section class="card">
+    <h2>Habeba Abdelaziz</h2>
+    <p class="role">Student Ambassador · AOU Egypt</p>
+    <a class="btn wa" href="https://wa.me/201005586926">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.6-2-1-1 .8a4 4 0 0 1-1.7-1.7l.8-1-1-2z" fill="currentColor" stroke="none"/></svg>
+      <span>Chat on WhatsApp<small>01005586926</small></span>
+    </a>
+    <a class="btn mail" href="mailto:s23510326EG@std.aou.edu.eg">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6l8.5 7 8.5-7"/></svg>
+      <span>Send an email<small>s23510326EG@std.aou.edu.eg</small></span>
+    </a>
+  </section>
+
+  <section class="card">
+    <h2>Habiba Essam</h2>
+    <p class="role">Student Ambassador · AOU Egypt</p>
+    <a class="btn wa" href="https://wa.me/201002074684">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.6-2-1-1 .8a4 4 0 0 1-1.7-1.7l.8-1-1-2z" fill="currentColor" stroke="none"/></svg>
+      <span>Chat on WhatsApp<small>01002074684</small></span>
+    </a>
+    <a class="btn mail" href="mailto:s23511710EG@std.aou.edu.eg">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6l8.5 7 8.5-7"/></svg>
+      <span>Send an email<small>s23511710EG@std.aou.edu.eg</small></span>
+    </a>
+  </section>
+
+  <div class="info">
+    <div class="online"><b>Online office hour every Monday &amp; Thursday</b><br>Send us a message to get the meeting link.</div>
+    <div><b>Office hours:</b> upon request, in-person or remotely</div>
+    <div><b>Students:</b> no appointment needed, just drop by</div>
+    <div><b>Instructors:</b> want a 2-minute class visit? Message either ambassador</div>
+  </div>
+  <p class="love">Love Your Journey</p>
+</main>
+</body>
+</html>
